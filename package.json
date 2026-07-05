@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-mall-assistant",
+  "version": "1.0.0",
+  "description": "AI WhatsApp assistant (Evolution API + Claude) for FAQs, orders and bookings. Multi-client ready.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

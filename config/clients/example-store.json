@@ -1,0 +1,23 @@
+{
+  "clientId": "example-store",
+  "businessName": "Example Fashion Store",
+  "evolutionInstance": "example-store-instance",
+  "evolutionApiKey": null,
+  "ownerNotifyNumber": "27821234567",
+  "currency": "R",
+  "hours": "Mon-Sat 09:00-18:00, Sun 09:00-15:00",
+  "location": "Shop 12, Fleurhof Mall, Fleurhof Drive, Johannesburg",
+  "faqs": [
+    { "q": "Do you do returns?", "a": "Yes, within 7 days with a valid receipt, unworn with tags." },
+    { "q": "Do you deliver?", "a": "Yes, local delivery within 10km for a R50 fee." },
+    { "q": "Do you have parking?", "a": "Yes, free parking at Fleurhof Mall." }
+  ],
+  "catalog": [
+    { "item": "Men's T-Shirt", "price": 199, "options": ["S", "M", "L", "XL"] },
+    { "item": "Women's Dress", "price": 349, "options": ["S", "M", "L"] },
+    { "item": "Sneakers", "price": 599, "options": ["6", "7", "8", "9", "10"] }
+  ],
+  "bookingEnabled": false,
+  "orderEnabled": true,
+  "greeting": "Hi! Welcome to Example Fashion Store 👋 Ask me about our products, hours, or place an order — I'm here to help!"
+}
